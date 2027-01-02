@@ -110,7 +110,7 @@ I help businesses reply to customers faster, automate repetitive work, and turn 
 ### Selected projects
 
 - 🎬 **[Video Content Moderation](https://github.com/ayahazem6103/short-videos-content-moderation)**: detects explicit content, profanity, and hate speech in Arabic and English videos
-- 🛋️ **Interior Design Generator and Editor** (graduation project): redesigns rooms from a prompt, and lets users change colors and materials on selected surfaces
+- 🛋️ **[Interior Design Generator and Editor](https://github.com/ayahazem6103/decorize-ai)** (graduation project): redesigns rooms from a prompt, and lets users change colors and materials on selected surfaces
 - 🧪 **[SQL Agent Eval](https://github.com/ayahazem6103/sql-agent-eval)**: an agent that queries databases in natural language, and a system to evaluate its reliability, latency, and cost
 - 💎 **[Noudar API](https://github.com/ayahazem6103/noudar-api)**: a NestJS and PostgreSQL backend for a jewelry e-commerce platform
 
