@@ -5,6 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;pause=1000&amp;color=C297FC&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Building+LLM+agents+and+RAG+systems;Automating+repetitive+business+work;Designing+the+backends+behind+them;From+AI+idea+to+working+product" alt="Building LLM agents, RAG systems, automations, and the backends behind them" />
 
 <p>
+  <a href="https://drive.google.com/file/d/1DpRdYHBV-w0swG9cPth2DLa10AOMG4Cm/view?usp=sharing"><img src="https://img.shields.io/badge/CV-4338CA?style=for-the-badge&logo=googledrive&logoColor=white" alt="CV" /></a>
   <a href="mailto:aya.hazem6103@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
   <a href="https://www.linkedin.com/in/ayahazem6103/"><img src="./assets/badge-linkedin.svg" alt="LinkedIn" /></a>
   <a href="https://www.kaggle.com/ayahazem6103"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
