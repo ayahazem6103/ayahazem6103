@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f172a,50:4338ca,100:06b6d4&amp;height=210&amp;section=header&amp;text=Aya%20Hazem&amp;fontSize=62&amp;fontColor=ffffff&amp;fontAlignY=36&amp;desc=AI%20Engineer%20%7C%20LLM%20Agents%2C%20RAG%2C%20Automation%20%7C%20Backend%20Systems&amp;descAlignY=58&amp;descSize=18&amp;animation=fadeIn" width="100%" alt="Aya Hazem, AI Engineer" />
+<img src="./assets/header.svg" width="100%" alt="Aya Hazem, AI Engineer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;pause=1000&amp;color=6366F1&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Building+LLM+agents+and+RAG+systems;Automating+repetitive+business+work;Designing+the+backends+behind+them;From+AI+idea+to+working+product" alt="Building LLM agents, RAG systems, automations, and the backends behind them" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;pause=1000&amp;color=C297FC&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Building+LLM+agents+and+RAG+systems;Automating+repetitive+business+work;Designing+the+backends+behind+them;From+AI+idea+to+working+product" alt="Building LLM agents, RAG systems, automations, and the backends behind them" />
 
 <p>
   <a href="mailto:aya.hazem6103@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
@@ -24,6 +24,12 @@
 I'm an AI Engineer based in **Cairo, Egypt** 🇪🇬. I build **LLM agents, RAG systems, automations, and the backends behind them**.
 
 I help businesses reply to customers faster, automate repetitive work, and turn AI ideas into products people actually use. I work end to end, from API and database design to integrations and deployment.
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=ayahazem6103&amp;border_radius=0&amp;hide_border=true&amp;background=0,0f141f,161b2a,21253a,333352,444067&amp;stroke=c297fc&amp;ring=c297fc&amp;fire=c297fc&amp;currStreakNum=ffffff&amp;sideNums=ffffff&amp;currStreakLabel=c297fc&amp;sideLabels=c297fc&amp;dates=c9c5d3" alt="Total contributions, current streak and longest streak" />
+</div>
 
 ## ⚡ Tech Stack
 
@@ -120,4 +126,4 @@ I help businesses reply to customers faster, automate repetitive work, and turn 
 - 💻 **24th of 250+ teams**: ECPC Collegiate Programming Qualifications, 2023
 - 🤝 **Mentor and instructor**: ICPC Mansoura (2022 – 2024) and CAT Reloaded (2022 – 2023)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f172a,50:4338ca,100:06b6d4&amp;height=120&amp;section=footer" width="100%" alt="" />
+<img src="./assets/footer.svg" width="100%" alt="" />
